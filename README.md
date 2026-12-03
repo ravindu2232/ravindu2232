@@ -87,12 +87,12 @@ Full-Stack Development ███████████████████
 ## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="30"> GitHub Activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ravindu2232&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ravindu2232&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=ravindu2232&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=ravindu2232&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindu2232&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <a href="https://github.com/ravindu2232#js-contribution-activity"><img width="95%" src="https://ghchart.rshah.org/4094ff/ravindu2232" alt="GitHub contribution calendar" /></a>
 </div>
 
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> Let's Connect
